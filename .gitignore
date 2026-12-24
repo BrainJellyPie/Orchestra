@@ -1,0 +1,13 @@
+data/
+output/
+__pycache__/
+*.pyc
+*.csv
+*.npz
+*.log
+.ipynb_checkpoints/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
